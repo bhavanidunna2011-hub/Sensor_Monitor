@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,result
+T01,Normal input,No validation errors,0 errors,PASS
+T02,Missing sensor value,Missing value detected,Row 1: Missing value; Row 1: Invalid value,PASS
+T03,Unsupported sensor,Unsupported sensor detected,Row 1: Unsupported sensor,PASS
